@@ -36,6 +36,13 @@
   - `l5/cost-accounting/`
   - `l5/when-to-stop/`
   - `l5/side-project-to-small-business/`
+  - `l5/quote-proposal-30-minutes/`
+  - `l5/meeting-notes-to-todos/`
+  - `l5/customer-reply-templates/`
+  - `l5/resume-self-introduction/`
+  - `l5/customer-message-reminders/`
+  - `l5/invoice-payment-reminders/`
+  - `l5/daily-weekly-report-summary/`
 - Level extras, EN+CN:
   - (none)
 - `sitemap.xml` — this subdomain's URLs only (`https://society.agentworld.top` + `/cn/` mirror)
@@ -44,9 +51,9 @@
 - `favicon.svg` — copied from `out/favicon.svg` (2026-12-30 fix: the split
   used to omit it, so the live subdomain 404'd on `/favicon.svg`)
 
-Link rewrites applied by the split (308 kept in-repo, 210
+Link rewrites applied by the split (490 kept in-repo, 324
 pointed at the hub, 0 pointed at the next subdomain door,
-104 canonical/hreflang URLs moved to this subdomain):
+160 canonical/hreflang URLs moved to this subdomain):
 own-level links stay relative inside this folder; every other level,
 `about` / `contact` / `disclosure` and the hub home link to
 `https://agentworld.top/...`; the next-door link points at the next level's
@@ -91,8 +98,6 @@ subdomain (`https://<next>.agentworld.top/`).
 - No team members connected yet (BOSS finds partners offline).
 - The 7 out-of-range articles found 2026-12-30 (L1 quote/proposal, meeting
   notes, customer replies, résumé; L3 customer reminders, invoice reminders,
-  work reports) still sit at their L1/L3 URLs — the physical move to L5
-  needs BOSS's decision; their related/next links no longer surface them
-  from the wrong levels.
-
-Live: https://society.agentworld.top/ (Cloudflare Pages, deployed 2026-12-30)
+  work reports) were physically moved to L5 on 2026-12-30 (BOSS approved);
+  they now live at their L5 URLs with a moved-from notice, and the old
+  L1/L3 URLs 301-redirect to them (hub `_redirects`).
